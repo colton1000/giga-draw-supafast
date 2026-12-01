@@ -1,0 +1,8 @@
+[package]
+name = "giga-draw-supafast"
+version = "0.1.0"
+edition = "2024"
+description = "A colorful Windows drawing app with pencil, pen, and paint brush tools"
+license = "MIT"
+
+[dependencies]
